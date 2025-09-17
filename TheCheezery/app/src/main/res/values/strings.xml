@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">TheCheezery</string>
+    <string name="welcome_text">Welcome to the Chezzery</string>
+    <string name="welcome_descrption">Home of the most wonderful desserts ever seen(and tasted) by human being</string>
+    <string name="button_start">get started!</string>
+    <string name="name">name</string>
+    <string name="last_name">Last name</string>
+    <string name="e_mail">E-Mail</string>
+    <string name="password">Password</string>
+    <string name="terms">I hace read and acept terms and conditions of The Cheezery</string>
+    <string name="sing_in">Sing in</string>
+    <string name="our_name">Our menu </string>
+    <string name="cold_drinks"> Cold drinks</string>
+    <string name="hot_drinks"> Hot drinks</string>
+    <string name="sweets"> Sweets</string>
+    <string name="salties">Sing in</string>
+    <string name="combos"> combos</string>
+    <string name="customizable"> Custom</string>
+
+
+</resources>
